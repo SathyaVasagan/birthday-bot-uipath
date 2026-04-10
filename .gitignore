@@ -1,0 +1,36 @@
+# UiPath system files
+
+.local/
+.objects/
+.project/
+.settings/
+.templates/
+.tmh/
+.entities/
+
+# Build / temp files
+
+*.dll
+*.json.lock
+PackageCache.json
+AllDependencies.json
+
+# Logs & temp
+
+*.log
+*.tmp
+
+# Excel temp files
+
+~$*.xlsx
+
+# User-specific
+
+*.suo
+*.user
+*.cache
+
+# OS files
+
+.DS_Store
+Thumbs.db
